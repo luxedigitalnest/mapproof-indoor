@@ -1,0 +1,35 @@
+{
+  "valid": {
+    "accepted": true,
+    "reason": "quality_thresholds_met",
+    "coverage": 1.0,
+    "rmse_m": 0.02828,
+    "max_error_m": 0.02828,
+    "matched_landmarks": 8,
+    "challenge_hash": "e615b0a42db7447c7e50a3d65d75eb923cf4b5e1fd7310870db4a64f8f96e4eb",
+    "evidence_hash": "b0f2a4dc9d9af8d11722107127eacb73bc857ace1deb19f2a81098caa4b5bc1e"
+  },
+  "drifted": {
+    "accepted": false,
+    "reason": "geometry_error",
+    "coverage": 1.0,
+    "rmse_m": 0.27713,
+    "max_error_m": 0.78026,
+    "matched_landmarks": 8,
+    "challenge_hash": "e615b0a42db7447c7e50a3d65d75eb923cf4b5e1fd7310870db4a64f8f96e4eb",
+    "evidence_hash": "238fecb63d6f7fa35afc8b820438ba301bf53e24768556c06968edfa1fb16cea"
+  },
+  "incomplete": {
+    "accepted": false,
+    "reason": "insufficient_coverage",
+    "coverage": 0.625
+  },
+  "duplicate": {
+    "accepted": false,
+    "reason": "duplicate_or_unknown_landmark"
+  },
+  "replay": {
+    "accepted": false,
+    "reason": "replay_or_nonce_mismatch"
+  }
+}
